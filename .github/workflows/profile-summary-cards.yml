@@ -18,7 +18,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
         with:
           card: stats
-          options: username=${{ github.repository_owner }}&theme=nord&show_icons=true&include_all_commits=true
+          options: username=${{ github.repository_owner }}&theme=nord&show_icons=true&include_all_commits=trueinclude_all_commits=true&hide_rank=true
           path: profile/stats.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: true # 取得に失敗したとき、エラー画像をcommitしない
