@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: write # 生成したカードのpushに必要
+  contents: write
 
 jobs:
   update-cards:
